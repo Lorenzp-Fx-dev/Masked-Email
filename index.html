@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mask Email</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Email Masking Tool</h1>
+        <form id="emailForm">
+            <label for="emailInput">Enter your email:</label>
+            <input type="text" id="emailInput" placeholder="Enter your email" aria-label="Email Input" required>
+            <button type="button" onclick="handleMaskEmail()" aria-label="Mask Email">Mask Email</button>
+            <p id="maskedEmail" aria-live="polite">Your maskedEmail will goes here....</p>
+        </form>
+    <script src="script.js"></script>
+</body>
+</html>
